@@ -1,0 +1,28 @@
+/*external Css code*/
+h3 {
+    color:brown;
+    font-size: 80px;
+}
+/*element selector*/
+h4 {
+    color:darkgreen;
+    font-size: 70px;
+}
+/*ID selector*/
+#hed {
+    color:darkorange;
+    font-size: 60px;
+}
+/*class selector*/
+.cls {
+    color:darkred;
+    font-size: 90px;
+}
+/*grouping selector*/
+p,h2,b {
+    color:darkcyan;
+}
+/*universal selector*/
+* {
+    font-weight: 900;
+}
